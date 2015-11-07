@@ -3,7 +3,7 @@
 2. Complete add employee action servlet. build tests.
 3. Complete remaing CRUD requirements for UserDoa and UserRoleDoa classes
 
-###Thoughts
+##Thoughts
 1. Currently have the form in a separate JSP. Contemplating using a modal form.  Decision by 11/9
 
 ##Progress
