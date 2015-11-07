@@ -7,8 +7,8 @@
 1. Currently have the form in a separate JSP. Contemplating using a modal form.  Decision by 11/9
 
 ##Progress
-1. UserDoaand UserRoleDoa are working with a Main class. 
-2. Currently working on integrating with the addEmployee jsp page. 
+1. UserDoa and UserRoleDoa are working with a Main class. 
+2. Currently working on integrating with the addEmployee.jsp page. 
 3. Refactored package layouts for organization
 
  
