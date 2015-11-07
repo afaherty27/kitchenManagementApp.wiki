@@ -1,4 +1,5 @@
-# 10/14:
+# 10/14
+
 ##Goals
    1. Create a database connection WORKING, REMOVED
    2. Complete LoginRedirect
