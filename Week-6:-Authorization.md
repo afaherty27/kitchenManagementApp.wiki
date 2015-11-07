@@ -1,5 +1,3 @@
-# Authorization
-
 ##Goals
    1. Create a database connection WORKING, REMOVED
    2. Complete LoginRedirect
