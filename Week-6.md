@@ -3,8 +3,8 @@ Began laying out framework for accessing each roles individual dashboard.  Will 
                   and test tomorrow
 ##10/16: 
 All role logins have been mapped in web.xml. Login modals are all coded.
-##10/18: cannot direct user to dashboards using directs.  /chef works correct. but /generalManager, /dish, and
-                    /lineCook do not. Confused. [Troubleshooting](https://github.com/afaherty27/kitchenManagementApp/wiki/Troubleshooting)
+##10/18: cannot direct user to dashboards using directs.  /chef works correct. but "/generalManager", "/dish", and
+                    "/lineCook" do not. Confused. [Troubleshooting](https://github.com/afaherty27/kitchenManagementApp/wiki/Troubleshooting)
 
 ##Goals
    1. Create a database connection WORKING, REMOVED
