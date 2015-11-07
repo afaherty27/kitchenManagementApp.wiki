@@ -10,5 +10,6 @@
 1. UserDoa and UserRoleDoa are working with a Main class. 
 2. Currently working on integrating with the addEmployee.jsp page. 
 3. Refactored package layouts for organization
+4. Log4j is now working correctly
 
  
