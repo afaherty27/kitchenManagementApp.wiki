@@ -5,7 +5,7 @@ This is where my troubleshooting attempts will be documented
 App would not request authorization for roles other than "chef"
 ##Troubleshooting Process
 
-#10/14
+#11/14
 ##Problem
 Upon submitting the new user form, I received a HibernateException.
 
