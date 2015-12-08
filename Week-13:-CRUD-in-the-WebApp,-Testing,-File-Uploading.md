@@ -6,6 +6,7 @@
 
 ##Progress
 1. The chef role can now complete all CRUD operations.
+2. Chef role can upload a recipe document to the webapp server
 
 ##Notes
 I had a small issue with my delete modal firing off the servlet.  After rerouting the update servlet as the delete servlet, the problem persisted.  A quick look through my delete related classes, and I realized I had WebServlet annotation in my DeleteUserAction class that was creating the issue.  
