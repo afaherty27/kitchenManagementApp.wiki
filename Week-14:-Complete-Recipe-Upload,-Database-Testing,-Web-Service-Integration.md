@@ -20,7 +20,7 @@ the database with the required information.
 ###Solution
 After some digging, I came across an article explaining my exact situation.
 
-In my upload form, I have the following code:
+In my upload form, I have the following code:  
 `<form class="form-horizontal" method="post" enctype="multipart/form-data" action="uploadRecipe">`
 
 the enctype="multipart/form-data" was the culprit.
@@ -30,3 +30,6 @@ I had, but I still need to research why it resolved it during break.
 
 [Reference](http://stackoverflow.com/questions/2422468/how-to-upload-files-to-server-using-jsp-servlet/2424824#2424824)
 
+##Lessons Learned
+I struggled for about an hour getting the upload to work, while also retrieving the information required
+for the database.  I opened up my source code from last semester, and decided to abandon ship, and try with the code I had there, and utilized a few lines from the REFERENCE link I posted.  Within 45 minutes, I was uploading the file, and writing the details I will need to use later on to the database.
