@@ -23,7 +23,7 @@ After some digging, I came across an article explaining my exact situation.
 In my upload form, I have the following code:  
 `<form class="form-horizontal" method="post" enctype="multipart/form-data" action="uploadRecipe">`
 
-the enctype="multipart/form-data" was the culprit.
+the `enctype="multipart/form-data"` was the culprit.
 
 The @MultiPart annotation allows the servlet to recognize that multipart data is coming in.  This resolved the issue
 I had, but I still need to research why it resolved it during break.
