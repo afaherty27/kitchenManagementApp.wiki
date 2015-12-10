@@ -44,6 +44,7 @@ I was simply writing a new file to the server.  No file content was associated w
             Files.copy(fileContent, file.toPath(), StandardCopyOption.REPLACE_EXISTING);
         }
 
+However, I have to restart the server to view these files now.
 ##Lessons Learned
 I struggled for about an hour getting the upload to work, while also retrieving the information required
 for the database.  I opened up my source code from last semester, and decided to abandon ship, and try with the code I had there, and utilized a few lines from the REFERENCE link I posted.  Within 45 minutes, I was uploading the file, and writing the details I will need to use later on to the database.  
