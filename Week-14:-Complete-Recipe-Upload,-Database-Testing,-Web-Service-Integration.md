@@ -39,10 +39,10 @@ I was simply writing a new file to the server.  No file content was associated w
 
 `File file = new File(UPLOAD_DIRECTORY , fileName);`
 
-        `try (InputStream fileContent = filePart.getInputStream()) {
+       try (InputStream fileContent = filePart.getInputStream()) {
 
             Files.copy(fileContent, file.toPath(), StandardCopyOption.REPLACE_EXISTING);
-        }`
+        }
 
 ##Lessons Learned
 I struggled for about an hour getting the upload to work, while also retrieving the information required
