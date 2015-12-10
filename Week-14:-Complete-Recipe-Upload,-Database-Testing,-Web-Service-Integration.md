@@ -36,8 +36,8 @@ Just noticed the files getting uploaded are empty files. YAY!
 
 ## Solution 2
 I was simply writing a new file to the server.  No file content was associated with it. Yesterdays 3am coding session was not as smooth as I thought, and I missed some key thought processes. Thanks to an [article](http://stackoverflow.com/questions/18664579/recommended-way-to-save-uploaded-files-in-a-servlet-application/18664715#18664715) on stackoverflow, I quickly got back on track, after finding the following code snippet:
-`
-File file = new File(UPLOAD_DIRECTORY , fileName);
+
+`File file = new File(UPLOAD_DIRECTORY , fileName);
 
         try (InputStream fileContent = filePart.getInputStream()) {
 
