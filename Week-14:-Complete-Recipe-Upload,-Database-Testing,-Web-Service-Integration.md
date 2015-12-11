@@ -44,7 +44,17 @@ I was simply writing a new file to the server.  No file content was associated w
             Files.copy(fileContent, file.toPath(), StandardCopyOption.REPLACE_EXISTING);
         }
 
-However, I have to restart the server to view these files now.
+##Issue 3
+After getting the content to upload to the server, I had to restart the server to be able view the file in the modal.
+
+##Solution 3
+I recalled a line of code to view an image file from the Advanced Java class, `servletRequest.getContextPath()`. I decided to try this once again, but was not sure how to string it together.  
+My first attempt involved trying to set the link using multiple expression language tags one after another to build a link.  Failed horribly.  
+Next, I tried to write the link with an enhanced for loop in my servlet, but I was recieving `null` as the value of the file path and file name.  
+Finally, I decided to try using a jsp scriptlet within the element:  
+`<a href="<%=request.getContextPath()%>${recipe.getFilePath()}">${recipe.getRecipeName()}`  
+I am happy to report this solution worked, and I can open the file immediately after the upload.
+
 ##Lessons Learned
 I struggled for about an hour getting the upload to work, while also retrieving the information required
 for the database.  I opened up my source code from last semester, and decided to abandon ship, and try with the code I had there, and utilized a few lines from the REFERENCE link I posted.  Within 45 minutes, I was uploading the file, and writing the details I will need to use later on to the database.  
