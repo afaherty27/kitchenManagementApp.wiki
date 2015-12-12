@@ -58,4 +58,4 @@ I am happy to report this solution worked, and I can open the file immediately a
 ##Lessons Learned
 I struggled for about an hour getting the upload to work, while also retrieving the information required
 for the database.  I opened up my source code from last semester, and decided to abandon ship, and try with the code I had there, and utilized a few lines from the REFERENCE link I posted.  Within 45 minutes, I was uploading the file, and writing the details I will need to use later on to the database.  
-Just because a file is getting has been loaded 
+Just because a file has been uploaded does not mean it is accessible
