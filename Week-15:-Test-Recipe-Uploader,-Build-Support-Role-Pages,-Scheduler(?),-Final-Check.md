@@ -11,18 +11,19 @@
 
 ##Plan for the week
 1. Wednesday  
-reconfigure the manage employees to work with the new foreign key setup
+---Reconfigure the manage employees to work with the new foreign key setup
 2. Thursday  
-build tests for DAO's, and recipe upload (break the working code out of servlet as well)
+---Build tests for DAO's, and recipe upload (break the working code out of servlet as well)
 3. Friday  
-Finish any tests that are not completed
+---Finish any tests that are not completed
 4. Saturday  
-Build linecook, generalmanager, and dish jsp pages
+---Build linecook, generalmanager, and dish jsp pages
 5. Sunday  
-Implement a web service
+---Implement a web service
 6. Monday  
-Finish web service portion, make a final run through  
-Present
+---Finish web service portion, make a final run through  
+---Present
 7. Tuesday  
-Rest
+---Rest  
+
 ##Notes
