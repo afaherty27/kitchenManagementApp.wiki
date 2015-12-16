@@ -7,5 +7,22 @@
 6. Final Run through to make sure everything works (Sunday PM/Monday AM)
 
 ##Progress
+1. Wasn't in the itinerary, but I got the users table and user_roles table working with a foreign key. It was a bit confusing, but once they hibernate configuration files, and POJO's were setup, making the final changes to get it working within the webapp were quite simple, and cleared out a lot of code in a few other classes. 
 
+##Plan for the week
+1. Wednesday  
+reconfigure the manage employees to work with the new foreign key setup
+2. Thursday  
+build tests for DAO's, and recipe upload (break the working code out of servlet as well)
+3. Friday  
+Finish any tests that are not completed
+4. Saturday  
+Build linecook, generalmanager, and dish jsp pages
+5. Sunday  
+Implement a web service
+6. Monday  
+Finish web service portion, make a final run through  
+Present
+7. Tuesday  
+Rest
 ##Notes
