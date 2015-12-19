@@ -16,6 +16,8 @@
 
 4. The `com.kitchenApp.application.action` package tests are completed. However, as of right now, I will have to sacrifice coverage percentage due to needing to mock a Part object due to needing the the `javax.servlet.http.Part` API. Currently sitting at 87% for the package.
 
+5. The `com.kitchenApp.database.dataAccess` package tests are complete.  I spent a few hours researching how to get the `HibernateException` to test.  From my deduction, testing a framework operation, and testing the database is not the right way to go about it.  What is weird is that when first ran, my first DAO method will show the 'HibernateException' as getting tested.  An issue that came up while testing the `UserDao` was that I ran a test that gave me 81% coverage, then after running the test suite, that coverage went down to 74%.  No changes made to the test file.  Another issue I am having with running my tests, are my coverage rates are not accurate, as in the `RecipeDaoTest`, closing `}`'s are getting including as missing line coverage, but in the `UserDao` and `UserRoleDao` this issue is not occurring.  Not really sure what is going on, but I will be looking into it.
+
 
 
 ##Plan for the week
