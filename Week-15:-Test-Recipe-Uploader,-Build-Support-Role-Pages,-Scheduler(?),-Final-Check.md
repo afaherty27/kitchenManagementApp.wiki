@@ -18,6 +18,8 @@
 
 5. The `com.kitchenApp.database.dataAccess` package tests are complete.  I spent a few hours researching how to get the `HibernateException` to test.  From my deduction, testing a framework operation, and testing the database is not the right way to go about it.  What is weird is that when first ran, my first DAO method will show the 'HibernateException' as getting tested.  An issue that came up while testing the `UserDao` was that I ran a test that gave me 81% coverage, then after running the test suite, that coverage went down to 74%.  No changes made to the test file.  Another issue I am having with running my tests, are my coverage rates are not accurate, as in the `RecipeDaoTest`, closing `}`'s are getting including as missing line coverage, but in the `UserDao` and `UserRoleDao` this issue is not occurring.  Not really sure what is going on, but I will be looking into it.
 
+6. Created `ApplicationStartup` class.  Altered all previous work to run the DAO classes from instances of the DAO's instantiated in the class. Upload paths are now being accessed via the properties file loaded in this class.
+
 
 
 ##Plan for the week
