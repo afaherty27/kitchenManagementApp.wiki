@@ -20,6 +20,12 @@
 
 6. Created `ApplicationStartup` class.  Altered all previous work to run the DAO classes from instances of the DAO's instantiated in the class. Upload paths are now being accessed via the properties file loaded in this class.
 
+7. Fixed a couple of small bugs in my test code.  Not really sure why, but it is the same method throwing an error each time, and adding a `- 1` to the list size or removing it solves the issue.
+
+8. Had a little scare when my file upload was not receiving data from the properties file, and then started throwing `IOExceptions` when I attempted to fix it.  Reverting the file did not work.  After a stroll around the house, I managed to trace it back to having accidentally typing a character in my `setAttribute` param within the `ApplicationStartup` file. Oops.
+
+9. Saw the link on Slack for the email web service that a team in class made.  After viewing the code to setup use of it, it was very straight forward, and worked seamlessly
+
 
 
 ##Plan for the week
